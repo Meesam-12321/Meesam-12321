@@ -1,5 +1,3 @@
-<a href="https://meesam-12321.github.io/"><img src="https://meesam-12321.github.io/media/card.jpg" alt="Meesam Imran speaking on camera, drawn in dots. I build AI agents that finish the whole job." width="100%"></a>
-
 # Hi, I'm Meesam
 
 I'm an AI and full-stack engineer. I build AI agents that finish a whole job, with a person approving what matters. I work remotely from Pakistan with teams in the US, Canada and Kuwait.
