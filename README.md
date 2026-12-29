@@ -6,8 +6,8 @@
 ---
 
 ## 🚀 About Me  
-🎓 **Bachelor of Science in Computer Science** | Namal University, Mianwali | **Expected Graduation**: June 2025  
-💻 Passionate about software development, cloud computing, DevOps, and backend engineering.  
+🎓 **Bachelor of Science in Computer Science** | Namal University, Mianwali |
+💻 Experienced in AI development, cloud computing, and backend engineering.  
 🏆 Competitive programmer and tech enthusiast with a knack for creating innovative solutions.  
 
 ---
